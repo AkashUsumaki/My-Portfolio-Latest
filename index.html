@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Akash K | AI Engineer &amp; AI Developer Portfolio</title>
+    <meta
+      name="description"
+      content="Explore Akash K's portfolio featuring Artificial Intelligence, Machine Learning, Generative AI, Full Stack Development and real-world engineering projects."
+    />
+    <meta
+      name="keywords"
+      content="Akash K, AI Engineer, AI Developer, Machine Learning, Generative AI, Full Stack Developer, React, Python, PyTorch, FastAPI, HICET Coimbatore"
+    />
+    <meta name="author" content="Akash K" />
+    <meta name="theme-color" content="#080812" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Akash K | AI Engineer &amp; AI Developer Portfolio" />
+    <meta
+      property="og:description"
+      content="Building intelligent digital solutions through Artificial Intelligence, Machine Learning, Generative AI and Full Stack Development."
+    />
+    <meta property="og:image" content="/images/profile.png" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Akash K | AI Engineer &amp; AI Developer Portfolio" />
+    <meta
+      name="twitter:description"
+      content="Explore Akash K's portfolio featuring AI, ML, Generative AI, and Full Stack Engineering projects."
+    />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Google Fonts: Space Grotesk, Inter, JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Theme bootstrap to prevent FOUC -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('akash-portfolio-theme');
+          if (saved === 'light') {
+            document.documentElement.classList.remove('dark');
+            document.querySelector('meta[name="theme-color"]').setAttribute('content', '#F8FAFC');
+          } else {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Structured Data (no phone number exposed) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Akash K",
+        "jobTitle": "AI Engineer & AI Developer",
+        "email": "mailto:akashan54321@gmail.com",
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Hindusthan College of Engineering and Technology, Coimbatore"
+        },
+        "sameAs": [
+          "https://github.com/AkashUsumaki",
+          "https://www.linkedin.com/in/akashkasiit/"
+        ],
+        "knowsAbout": [
+          "Artificial Intelligence",
+          "Machine Learning",
+          "Generative AI",
+          "Deep Learning",
+          "Natural Language Processing",
+          "Full Stack Web Development"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
